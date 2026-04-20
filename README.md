@@ -5,7 +5,6 @@ I enjoy tackling complex problems and continuously learning new skills.
 
 Recently, I started exploring computer science and software development alongside my medical career, joining 42 Lyon / Charbonnières in late 2025.
 
----
 
 ## 🧭 About me
 
@@ -17,7 +16,6 @@ Recently, I started exploring computer science and software development alongsid
 
 🔀 Transitioning toward a hybrid profile between healthcare and tech
 
---- 
 
 ## 🛠 Tech Stack
 
@@ -40,7 +38,6 @@ Currently building strong foundations through the 42 curriculum
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=qtn-grd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=FFFFFF" alt="Top Languages" />
 </p>
 
----
 
 ## 📬 Contact
 
