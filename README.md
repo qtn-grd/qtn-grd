@@ -43,4 +43,9 @@ Currently building strong foundations through the 42 curriculum
 
 Email: quentin.gairaud@gmail.com
 
+<br/>
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=qtn-grd.qtn-grd&"  />
+</div>
+
 
